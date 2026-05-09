@@ -30,7 +30,7 @@ public class AddVehicleDomain {
 		return id;
 	}
 	
-	private void generateId() {
+  	private void generateId() {
 		this.id = UUID.randomUUID();
 	}
 	

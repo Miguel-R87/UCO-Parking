@@ -8,6 +8,6 @@ import co.edu.uco.ucoparking.features.vehicle.addvehicle.application.usecase.dom
 
 @Mapper(componentModel = "spring")
 public interface AddVehicleMapper extends DTOMapper<AddVehicleDTO, AddVehicleDomain> {
+														
 	
-	
-}
+	}
